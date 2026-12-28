@@ -1,2 +1,9 @@
-# Trabalho_ADS_FDS
-Trabalho da faculdade Uninter para criação de uma página HTML de apresentação.
+# Trabalho ADS — FDS
+
+Página HTML de apresentação feita para a faculdade (Uninter), desenvolvida pelo dispositivo móvel.
+
+## Tecnologias
+
+- HTML
+- CSS (`estilo.css`)
+- JavaScript (`script.js`)
