@@ -32,7 +32,7 @@ h1 {
     text-align: center;
     /* Parte que define a posição do Ttulo na tela, definido para o centro */
 
-    font-size: 330%;
+    font-size: clamp(2rem, 8vw, 3.3rem);
     /* Tamanho do título principal */
 
     margin-bottom: 50px;
@@ -60,19 +60,6 @@ p {
 }
 
 
-p2 {
-    color: #4444;
-    /* Cor do texto dos parágrafos */
-
-    text-align: justify, center;
-    /* Alinha o texto de acordo com as margens e centraliza */
-    
-
-    
-    font-size: 100%;
-    /* Tamanho da fonte das letras do parágrafo */
-
-}
 
 
 
@@ -104,6 +91,8 @@ ul {
     /* Espaço entre a imagem e a tabela */
 
     width: 50%;
+    max-width: 640px;
+    height: auto;
     /* Ajuste do Tamanho da imagem */
 
     margin-left: auto;
@@ -236,7 +225,10 @@ td {
 
 .imgTabela {
 
-    max-width: 150px;
+    width: 150px;
+    max-width: 100%;
+    height: 150px;
+    object-fit: cover;
     /* Largura máxima da imagem */
 
     max-height: 150px;
@@ -336,6 +328,8 @@ a:hover {
 /* Estilo da mensagem mostrada ao selecionar o botão */
 
 #mensagem {
+
+    white-space: pre-line;
 
     text-align: center;
 

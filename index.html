@@ -5,6 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página de apresentação de Luiz Claudio do Nascimento Santana: hobbies, países que quer conhecer e uma mensagem de motivação.">
     <title>Luiz Santana</title>
 
     <!-- Link para o arquivo CSS para o estilo da página -->
@@ -18,16 +19,16 @@
     <h1 id="titulo"> Luiz Claudio do Nascimento Santana</h1>
 
     <!-- Apresentando uma breve autobiografia (nome, idade, cidade, interesses etc.). -->
-    <p>Me chamo Luiz Claudio, tenho 25 anos e atualmente estou morando na cidade de Cariacica no estado do Espirito Santo, Brasil. Nasci em Valença Bahia e como um bom baiano do litoral, gosto muito de aproveitar uma praia (o problema é que as águas daqui do ES que são geladas demais), gosto de esportes e apaixonado por aprender coisas novas.</p>
+    <p>Me chamo Luiz Claudio, tenho 25 anos e atualmente estou morando na cidade de Cariacica no estado do Espírito Santo, Brasil. Nasci em Valença, Bahia e como um bom baiano do litoral, gosto muito de aproveitar uma praia (o problema é que as águas daqui do ES que são geladas demais), gosto de esportes e apaixonado por aprender coisas novas.</p>
     <br>
 
     
 
     <!-- Botão para mostrar uma mensagem -->
-    <button id="botao">Clique para ver uma mensagem!</button>
+    <button id="botao" class="botaoMensagem" type="button" aria-expanded="false" aria-controls="mensagem">Clique para ver uma mensagem!</button>
 
     <!-- Área onde a mensagem vai ser mostrada -->
-    <p id="mensagem"></p>
+    <p id="mensagem" role="status"></p>
 
     <!-- Link para o script externo -->
     <script src="script.js"></script>
@@ -45,13 +46,13 @@
 
         <li>Esportes</li>
 
-        <li>Aprender conhecimentos aleatorios</li>
+        <li>Aprender conhecimentos aleatórios</li>
 
     </ul>
 
 
     <!-- Imagem dos meus passatempos quando quero pensar um pouco sobre algo, retirado do meu perfil do facebook.-->
-    <img src="../Trabalho_ADS_FDS/imgs/meuGosto.jpeg" alt="Imagem de várias peças de quebra-cabeça empilhadas e um cubo mágico em cima de uma mesa, próximo da caixa do quebra quebra-cabeça " class="imgPrincipal">
+    <img src="imgs/meuGosto.jpeg" alt="Imagem de várias peças de quebra-cabeça empilhadas e um cubo mágico em cima de uma mesa, próximo da caixa do quebra quebra-cabeça " class="imgPrincipal" decoding="async">
 
 
 
@@ -78,9 +79,9 @@
 
             <tr>
 
-                <td>Suiça</td>
+                <td>Suíça</td>
 
-                <td><img src="../Trabalho_ADS_FDS/imgs/Suica.jpg" alt="imagem de uma vila na Suiça" class="imgTabela"></td>
+                <td><img src="imgs/Suica.jpg" alt="imagem de uma vila na Suiça" class="imgTabela" loading="lazy" decoding="async"></td>
 
             </tr>
 
@@ -88,7 +89,7 @@
 
                 <td>Japão</td>
 
-                <td><img src="../Trabalho_ADS_FDS/imgs/Japao.jpg" alt="imagem de uma barquinho passando entre arvores de cerejeira" class="imgTabela"></td>
+                <td><img src="imgs/Japao.jpg" alt="imagem de uma barquinho passando entre arvores de cerejeira" class="imgTabela" loading="lazy" decoding="async"></td>
 
             </tr>
 
@@ -96,7 +97,7 @@
 
                 <td>Canadá</td>
 
-                <td><img src="../Trabalho_ADS_FDS/imgs/Canada.jpg" alt="A famosa Banff Avenue em um dia ensolarado de verão em Banff, Alberta" class="imgTabela"></td>
+                <td><img src="imgs/Canada.jpg" alt="A famosa Banff Avenue em um dia ensolarado de verão em Banff, Alberta" class="imgTabela" loading="lazy" decoding="async"></td>
 
             </tr>
 
@@ -106,7 +107,7 @@
     <!-- Fim da tabela de países que quero conhecer -->
 
     <!-- Link de interesse pessoal para conhecimentos diversos -->
-    <a href="https://www.youtube.com/@veritasium">Canal no Youtube favorito</a>
+    <a href="https://www.youtube.com/@veritasium" target="_blank" rel="noopener noreferrer">Canal no Youtube favorito</a>
 
 </body>
 

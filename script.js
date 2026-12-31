@@ -1,6 +1,7 @@
 
 // Esta é a variavel para mostrar a mensagem que será usada
-let mensagem = document.querySelector('#mensagem');
+const mensagem = document.querySelector('#mensagem');
+const botao = document.querySelector('#botao');
 
 // Esta é a variavel da mensagem
 let mensagemF = ''
@@ -9,7 +10,7 @@ let mensagemF = ''
 let contaClique = 0;
 
 // Definindo açãoo para ao clickar no botão
-document.querySelector('#botao').addEventListener('click', e => {
+botao.addEventListener('click', () => {
 
     // soma 1 click
     contaClique++;
@@ -23,5 +24,6 @@ document.querySelector('#botao').addEventListener('click', e => {
     }
 
     // Altera a mensagem na página.
-    mensagem.innerText = mensagemF;
+    mensagem.textContent = mensagemF;
+    botao.setAttribute('aria-expanded', String(mensagemF !== ''));
 });
